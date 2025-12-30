@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Systemic Remedy for Unaccounted Guardianship Estates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="max-width">
+        <p class="eyebrow">Interactive Artifact</p>
+        <h1>Systemic Remedy for Unaccounted Guardianship Estates</h1>
+        <p class="lede">
+          A practitioner-focused, interactive overview of the representative proceeding
+          that remains unused under the Immigration (Guardianship of Children) Act 1946
+          (Cth) and Part IVA of the Federal Court of Australia Act 1976 (Cth).
+        </p>
+        <div class="cta-row">
+          <button class="primary" id="scroll-to-action">See the class recipe</button>
+          <button class="ghost" id="copy-brief">Copy 90-second brief</button>
+          <span class="copy-status" aria-live="polite"></span>
+        </div>
+        <div class="grid stats" role="list">
+          <!-- populated by script.js -->
+        </div>
+      </div>
+    </header>
+
+    <main class="max-width">
+      <section class="panel">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">The class in one paragraph</p>
+            <h2>Precisely defined claim space</h2>
+          </div>
+          <div class="pills" id="common-issues">
+            <!-- populated by script.js -->
+          </div>
+        </div>
+        <p class="paragraph">
+          Every non-citizen child who arrived in Australia since 1946 became a ward under
+          the IGOC Act with a statutory guardian for their <em>estate in Australia</em>.
+          Fiduciary duties mirror a natural guardian: preserve, account, and return at
+          majority. No systematic, post-majority accounting is visible in the public
+          record. One representative plaintiff with an unreconciled estate can commence a
+          Part IVA proceeding (s33C) against the Commonwealth/Minister for Home Affairs to
+          resolve common issues of breach and distribution. Opt-out forms the class (s33J)
+          after notice. Common questions: failure to account, failure to return estates at
+          majority, and treatment of surplus under equitable principles (cf. Amerind
+          [2019]).
+        </p>
+      </section>
+
+      <section class="panel">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Interactive timeline</p>
+            <h2>49 years of class machinery, 79 years of guardianship duties</h2>
+          </div>
+          <div class="controls" aria-label="Timeline filters">
+            <label class="search">
+              <span class="sr-only">Search timeline</span>
+              <input type="search" id="timeline-search" placeholder="Search events, cases, or statutes" />
+            </label>
+            <div class="filter-chips" id="timeline-filters" role="group" aria-label="Categories"></div>
+          </div>
+        </div>
+        <div id="timeline" class="timeline" aria-live="polite"></div>
+      </section>
+
+      <section class="panel layout-two">
+        <div>
+          <p class="eyebrow">Action pathway</p>
+          <h2 id="action">Representative proceeding recipe</h2>
+          <ol class="steps" id="action-steps">
+            <!-- populated by script.js -->
+          </ol>
+        </div>
+        <div>
+          <div class="callout">
+            <p class="eyebrow">Why it meets s33C</p>
+            <ul class="checklist" id="s33c-checklist">
+              <!-- populated by script.js -->
+            </ul>
+          </div>
+          <div class="callout secondary">
+            <p class="eyebrow">Key references</p>
+            <ul class="refs" id="reference-list">
+              <!-- populated by script.js -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Cross-system resonance</p>
+            <h2>Patterns across registration and guardianship estates</h2>
+          </div>
+          <div class="toggle-row">
+            <label class="toggle">
+              <input type="checkbox" id="condense-patterns" />
+              <span>Condensed view</span>
+            </label>
+          </div>
+        </div>
+        <div class="pattern-table" id="pattern-table">
+          <!-- populated by script.js -->
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Signals from silence</p>
+            <h2>What the absence of filings already tells us</h2>
+          </div>
+          <button class="ghost" id="toggle-silence">Toggle details</button>
+        </div>
+        <div class="grid three" id="silence-facts">
+          <!-- populated by script.js -->
+        </div>
+      </section>
+
+      <section class="panel panel-accent">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Ready prompt</p>
+            <h2>90-second advocate brief</h2>
+          </div>
+          <button class="primary" id="copy-brief-bottom">Copy brief</button>
+        </div>
+        <pre class="brief" id="brief-text" aria-label="Copy-ready summary"></pre>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="max-width">
+        <p>
+          Interactive artifact drafted for legal practitioners evaluating a systemic
+          remedy under Part IVA (FCAA 1976) and the Immigration (Guardianship of
+          Children) Act 1946.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
